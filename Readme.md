@@ -1,4 +1,4 @@
-# Project T5 — Customer Retention Investigation
+# Customer Retention Investigation
 
 ## 1. Business Problem
 Leadership at a subscription snack-box company suspects customer retention
